@@ -33,3 +33,10 @@ COSMIC_REF="$R_LIBS_USER/MutationalPatterns/extdata/signatures/snv_COSMIC_v3.2_r
 
 # The Python/R programs in analysis/ read their paths from these variables
 export PROJECT RESULTS PASS_VCF CLINVAR_VCF SIG_VCF_DIR GENCODE_CHR12 HG19 R_LIBS_USER COSMIC_REF
+
+# --- Head and neck sample AD2881 (WGS, Mutect2 PASS calls provided by the course, GRCh38) ---
+AD2881_VCF="$COURSE/2026/VEP/input/Panagiotis_Chouvardas_2026/AD2881.PASS.vcf.gz"
+REF_HG38="$COURSE/2026/references/Homo_sapiens_assembly38.fasta"   # reference of the AD2881 alignment
+CANCER_GENES="$COURSE/2026/VEP/cancerGeneList.txt"                 # OncoKB cancer gene list (course copy)
+COSMIC_REF38="$R_LIBS_USER/MutationalPatterns/extdata/signatures/snv_COSMIC_v3.2_reference_GRCh38.txt"
+export AD2881_VCF REF_HG38 CANCER_GENES COSMIC_REF38
