@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="650" viewBox="0 0 1600 650">
+<rect width="100%" height="100%" fill="white"/>
+<text x="85" y="45" font-size="25" font-family="Arial">all_samples - SBS96 mutational spectrum</text>
+<line x1="85" y1="520.0" x2="1515" y2="520.0" stroke="#dddddd"/>
+<text x="75" y="524.0" text-anchor="end" font-size="13" font-family="Arial">0.0</text>
+<line x1="85" y1="434.0" x2="1515" y2="434.0" stroke="#dddddd"/>
+<text x="75" y="438.0" text-anchor="end" font-size="13" font-family="Arial">40.2</text>
+<line x1="85" y1="348.0" x2="1515" y2="348.0" stroke="#dddddd"/>
+<text x="75" y="352.0" text-anchor="end" font-size="13" font-family="Arial">80.4</text>
+<line x1="85" y1="262.0" x2="1515" y2="262.0" stroke="#dddddd"/>
+<text x="75" y="266.0" text-anchor="end" font-size="13" font-family="Arial">120.6</text>
+<line x1="85" y1="176.0" x2="1515" y2="176.0" stroke="#dddddd"/>
+<text x="75" y="180.0" text-anchor="end" font-size="13" font-family="Arial">160.8</text>
+<line x1="85" y1="90.0" x2="1515" y2="90.0" stroke="#dddddd"/>
+<text x="75" y="94.0" text-anchor="end" font-size="13" font-family="Arial">201.0</text>
+<rect x="85.00" y="492.19" width="13.90" height="27.81" fill="#4E79A7"/>
+<text transform="translate(87.0,532.0) rotate(65)" font-size="9" font-family="Arial">A[C&gt;A]A</text>
+<rect x="99.90" y="498.61" width="13.90" height="21.39" fill="#4E79A7"/>
+<text transform="translate(101.9,532.0) rotate(65)" font-size="9" font-family="Arial">A[C&gt;A]C</text>
+<rect x="114.79" y="502.89" width="13.90" height="17.11" fill="#4E79A7"/>
+<text transform="translate(116.8,532.0) rotate(65)" font-size="9" font-family="Arial">A[C&gt;A]G</text>
+<rect x="129.69" y="502.89" width="13.90" height="17.11" fill="#4E79A7"/>
+<text transform="translate(131.7,532.0) rotate(65)" font-size="9" font-family="Arial">A[C&gt;A]T</text>
+<rect x="144.58" y="498.61" width="13.90" height="21.39" fill="#4E79A7"/>
+<text transform="translate(146.6,532.0) rotate(65)" font-size="9" font-family="Arial">C[C&gt;A]A</text>
+<rect x="159.48" y="500.75" width="13.90" height="19.25" fill="#4E79A7"/>
+<text transform="translate(161.5,532.0) rotate(65)" font-size="9" font-family="Arial">C[C&gt;A]C</text>
+<rect x="174.38" y="490.05" width="13.90" height="29.95" fill="#4E79A7"/>
+<text transform="translate(176.4,532.0) rotate(65)" font-size="9" font-family="Arial">C[C&gt;A]G</text>
+<rect x="189.27" y="477.21" width="13.90" height="42.79" fill="#4E79A7"/>
+<text transform="translate(191.3,532.0) rotate(65)" font-size="9" font-family="Arial">C[C&gt;A]T</text>
+<rect x="204.17" y="502.89" width="13.90" height="17.11" fill="#4E79A7"/>
+<text transform="translate(206.2,532.0) rotate(65)" font-size="9" font-family="Arial">G[C&gt;A]A</text>
+<rect x="219.06" y="498.61" width="13.90" height="21.39" fill="#4E79A7"/>
+<text transform="translate(221.1,532.0) rotate(65)" font-size="9" font-family="Arial">G[C&gt;A]C</text>
+<rect x="233.96" y="513.58" width="13.90" height="6.42" fill="#4E79A7"/>
+<text transform="translate(236.0,532.0) rotate(65)" font-size="9" font-family="Arial">G[C&gt;A]G</text>
+<rect x="248.85" y="498.61" width="13.90" height="21.39" fill="#4E79A7"/>
+<text transform="translate(250.9,532.0) rotate(65)" font-size="9" font-family="Arial">G[C&gt;A]T</text>
+<rect x="263.75" y="500.75" width="13.90" height="19.25" fill="#4E79A7"/>
+<text transform="translate(265.8,532.0) rotate(65)" font-size="9" font-family="Arial">T[C&gt;A]A</text>
+<rect x="278.65" y="479.35" width="13.90" height="40.65" fill="#4E79A7"/>
+<text transform="translate(280.6,532.0) rotate(65)" font-size="9" font-family="Arial">T[C&gt;A]C</text>
+<rect x="293.54" y="498.61" width="13.90" height="21.39" fill="#4E79A7"/>
+<text transform="translate(295.5,532.0) rotate(65)" font-size="9" font-family="Arial">T[C&gt;A]G</text>
+<rect x="308.44" y="487.91" width="13.90" height="32.09" fill="#4E79A7"/>
+<text transform="translate(310.4,532.0) rotate(65)" font-size="9" font-family="Arial">T[C&gt;A]T</text>
+<rect x="323.33" y="513.58" width="13.90" height="6.42" fill="#222222"/>
+<text transform="translate(325.3,532.0) rotate(65)" font-size="9" font-family="Arial">A[C&gt;G]A</text>
+<rect x="338.23" y="515.72" width="13.90" height="4.28" fill="#222222"/>
+<text transform="translate(340.2,532.0) rotate(65)" font-size="9" font-family="Arial">A[C&gt;G]C</text>
+<rect x="353.12" y="520.00" width="13.90" height="0.00" fill="#222222"/>
+<text transform="translate(355.1,532.0) rotate(65)" font-size="9" font-family="Arial">A[C&gt;G]G</text>
+<rect x="368.02" y="513.58" width="13.90" height="6.42" fill="#222222"/>
+<text transform="translate(370.0,532.0) rotate(65)" font-size="9" font-family="Arial">A[C&gt;G]T</text>
+<rect x="382.92" y="507.16" width="13.90" height="12.84" fill="#222222"/>
+<text transform="translate(384.9,532.0) rotate(65)" font-size="9" font-family="Arial">C[C&gt;G]A</text>
+<rect x="397.81" y="517.86" width="13.90" height="2.14" fill="#222222"/>
+<text transform="translate(399.8,532.0) rotate(65)" font-size="9" font-family="Arial">C[C&gt;G]C</text>
+<rect x="412.71" y="517.86" width="13.90" height="2.14" fill="#222222"/>
+<text transform="translate(414.7,532.0) rotate(65)" font-size="9" font-family="Arial">C[C&gt;G]G</text>
+<rect x="427.60" y="509.30" width="13.90" height="10.70" fill="#222222"/>
+<text transform="translate(429.6,532.0) rotate(65)" font-size="9" font-family="Arial">C[C&gt;G]T</text>
+<rect x="442.50" y="517.86" width="13.90" height="2.14" fill="#222222"/>
+<text transform="translate(444.5,532.0) rotate(65)" font-size="9" font-family="Arial">G[C&gt;G]A</text>
+<rect x="457.40" y="520.00" width="13.90" height="0.00" fill="#222222"/>
+<text transform="translate(459.4,532.0) rotate(65)" font-size="9" font-family="Arial">G[C&gt;G]C</text>
+<rect x="472.29" y="517.86" width="13.90" height="2.14" fill="#222222"/>
+<text transform="translate(474.3,532.0) rotate(65)" font-size="9" font-family="Arial">G[C&gt;G]G</text>
+<rect x="487.19" y="513.58" width="13.90" height="6.42" fill="#222222"/>
+<text transform="translate(489.2,532.0) rotate(65)" font-size="9" font-family="Arial">G[C&gt;G]T</text>
+<rect x="502.08" y="464.38" width="13.90" height="55.62" fill="#222222"/>
+<text transform="translate(504.1,532.0) rotate(65)" font-size="9" font-family="Arial">T[C&gt;G]A</text>
+<rect x="516.98" y="500.75" width="13.90" height="19.25" fill="#222222"/>
+<text transform="translate(519.0,532.0) rotate(65)" font-size="9" font-family="Arial">T[C&gt;G]C</text>
+<rect x="531.88" y="511.44" width="13.90" height="8.56" fill="#222222"/>
+<text transform="translate(533.9,532.0) rotate(65)" font-size="9" font-family="Arial">T[C&gt;G]G</text>
+<rect x="546.77" y="455.82" width="13.90" height="64.18" fill="#222222"/>
+<text transform="translate(548.8,532.0) rotate(65)" font-size="9" font-family="Arial">T[C&gt;G]T</text>
+<rect x="561.67" y="500.75" width="13.90" height="19.25" fill="#E15759"/>
+<text transform="translate(563.7,532.0) rotate(65)" font-size="9" font-family="Arial">A[C&gt;T]A</text>
+<rect x="576.56" y="464.38" width="13.90" height="55.62" fill="#E15759"/>
+<text transform="translate(578.6,532.0) rotate(65)" font-size="9" font-family="Arial">A[C&gt;T]C</text>
+<rect x="591.46" y="487.91" width="13.90" height="32.09" fill="#E15759"/>
+<text transform="translate(593.5,532.0) rotate(65)" font-size="9" font-family="Arial">A[C&gt;T]G</text>
+<rect x="606.35" y="494.33" width="13.90" height="25.67" fill="#E15759"/>
+<text transform="translate(608.4,532.0) rotate(65)" font-size="9" font-family="Arial">A[C&gt;T]T</text>
+<rect x="621.25" y="376.67" width="13.90" height="143.33" fill="#E15759"/>
+<text transform="translate(623.2,532.0) rotate(65)" font-size="9" font-family="Arial">C[C&gt;T]A</text>
+<rect x="636.15" y="310.35" width="13.90" height="209.65" fill="#E15759"/>
+<text transform="translate(638.1,532.0) rotate(65)" font-size="9" font-family="Arial">C[C&gt;T]C</text>
+<rect x="651.04" y="423.73" width="13.90" height="96.27" fill="#E15759"/>
+<text transform="translate(653.0,532.0) rotate(65)" font-size="9" font-family="Arial">C[C&gt;T]G</text>
+<rect x="665.94" y="342.44" width="13.90" height="177.56" fill="#E15759"/>
+<text transform="translate(667.9,532.0) rotate(65)" font-size="9" font-family="Arial">C[C&gt;T]T</text>
+<rect x="680.83" y="498.61" width="13.90" height="21.39" fill="#E15759"/>
+<text transform="translate(682.8,532.0) rotate(65)" font-size="9" font-family="Arial">G[C&gt;T]A</text>
+<rect x="695.73" y="457.96" width="13.90" height="62.04" fill="#E15759"/>
+<text transform="translate(697.7,532.0) rotate(65)" font-size="9" font-family="Arial">G[C&gt;T]C</text>
+<rect x="710.62" y="445.12" width="13.90" height="74.88" fill="#E15759"/>
+<text transform="translate(712.6,532.0) rotate(65)" font-size="9" font-family="Arial">G[C&gt;T]G</text>
+<rect x="725.52" y="477.21" width="13.90" height="42.79" fill="#E15759"/>
+<text transform="translate(727.5,532.0) rotate(65)" font-size="9" font-family="Arial">G[C&gt;T]T</text>
+<rect x="740.42" y="299.65" width="13.90" height="220.35" fill="#E15759"/>
+<text transform="translate(742.4,532.0) rotate(65)" font-size="9" font-family="Arial">T[C&gt;T]A</text>
+<rect x="755.31" y="90.00" width="13.90" height="430.00" fill="#E15759"/>
+<text transform="translate(757.3,532.0) rotate(65)" font-size="9" font-family="Arial">T[C&gt;T]C</text>
+<rect x="770.21" y="398.06" width="13.90" height="121.94" fill="#E15759"/>
+<text transform="translate(772.2,532.0) rotate(65)" font-size="9" font-family="Arial">T[C&gt;T]G</text>
+<rect x="785.10" y="355.27" width="13.90" height="164.73" fill="#E15759"/>
+<text transform="translate(787.1,532.0) rotate(65)" font-size="9" font-family="Arial">T[C&gt;T]T</text>
+<rect x="800.00" y="505.02" width="13.90" height="14.98" fill="#76B7B2"/>
+<text transform="translate(802.0,532.0) rotate(65)" font-size="9" font-family="Arial">A[T&gt;A]A</text>
+<rect x="814.90" y="513.58" width="13.90" height="6.42" fill="#76B7B2"/>
+<text transform="translate(816.9,532.0) rotate(65)" font-size="9" font-family="Arial">A[T&gt;A]C</text>
+<rect x="829.79" y="511.44" width="13.90" height="8.56" fill="#76B7B2"/>
+<text transform="translate(831.8,532.0) rotate(65)" font-size="9" font-family="Arial">A[T&gt;A]G</text>
+<rect x="844.69" y="515.72" width="13.90" height="4.28" fill="#76B7B2"/>
+<text transform="translate(846.7,532.0) rotate(65)" font-size="9" font-family="Arial">A[T&gt;A]T</text>
+<rect x="859.58" y="515.72" width="13.90" height="4.28" fill="#76B7B2"/>
+<text transform="translate(861.6,532.0) rotate(65)" font-size="9" font-family="Arial">C[T&gt;A]A</text>
+<rect x="874.48" y="511.44" width="13.90" height="8.56" fill="#76B7B2"/>
+<text transform="translate(876.5,532.0) rotate(65)" font-size="9" font-family="Arial">C[T&gt;A]C</text>
+<rect x="889.38" y="509.30" width="13.90" height="10.70" fill="#76B7B2"/>
+<text transform="translate(891.4,532.0) rotate(65)" font-size="9" font-family="Arial">C[T&gt;A]G</text>
+<rect x="904.27" y="517.86" width="13.90" height="2.14" fill="#76B7B2"/>
+<text transform="translate(906.3,532.0) rotate(65)" font-size="9" font-family="Arial">C[T&gt;A]T</text>
+<rect x="919.17" y="513.58" width="13.90" height="6.42" fill="#76B7B2"/>
+<text transform="translate(921.2,532.0) rotate(65)" font-size="9" font-family="Arial">G[T&gt;A]A</text>
+<rect x="934.06" y="507.16" width="13.90" height="12.84" fill="#76B7B2"/>
+<text transform="translate(936.1,532.0) rotate(65)" font-size="9" font-family="Arial">G[T&gt;A]C</text>
+<rect x="948.96" y="517.86" width="13.90" height="2.14" fill="#76B7B2"/>
+<text transform="translate(951.0,532.0) rotate(65)" font-size="9" font-family="Arial">G[T&gt;A]G</text>
+<rect x="963.85" y="515.72" width="13.90" height="4.28" fill="#76B7B2"/>
+<text transform="translate(965.9,532.0) rotate(65)" font-size="9" font-family="Arial">G[T&gt;A]T</text>
+<rect x="978.75" y="515.72" width="13.90" height="4.28" fill="#76B7B2"/>
+<text transform="translate(980.8,532.0) rotate(65)" font-size="9" font-family="Arial">T[T&gt;A]A</text>
+<rect x="993.65" y="513.58" width="13.90" height="6.42" fill="#76B7B2"/>
+<text transform="translate(995.6,532.0) rotate(65)" font-size="9" font-family="Arial">T[T&gt;A]C</text>
+<rect x="1008.54" y="511.44" width="13.90" height="8.56" fill="#76B7B2"/>
+<text transform="translate(1010.5,532.0) rotate(65)" font-size="9" font-family="Arial">T[T&gt;A]G</text>
+<rect x="1023.44" y="483.63" width="13.90" height="36.37" fill="#76B7B2"/>
+<text transform="translate(1025.4,532.0) rotate(65)" font-size="9" font-family="Arial">T[T&gt;A]T</text>
+<rect x="1038.33" y="509.30" width="13.90" height="10.70" fill="#59A14F"/>
+<text transform="translate(1040.3,532.0) rotate(65)" font-size="9" font-family="Arial">A[T&gt;C]A</text>
+<rect x="1053.23" y="511.44" width="13.90" height="8.56" fill="#59A14F"/>
+<text transform="translate(1055.2,532.0) rotate(65)" font-size="9" font-family="Arial">A[T&gt;C]C</text>
+<rect x="1068.12" y="500.75" width="13.90" height="19.25" fill="#59A14F"/>
+<text transform="translate(1070.1,532.0) rotate(65)" font-size="9" font-family="Arial">A[T&gt;C]G</text>
+<rect x="1083.02" y="505.02" width="13.90" height="14.98" fill="#59A14F"/>
+<text transform="translate(1085.0,532.0) rotate(65)" font-size="9" font-family="Arial">A[T&gt;C]T</text>
+<rect x="1097.92" y="515.72" width="13.90" height="4.28" fill="#59A14F"/>
+<text transform="translate(1099.9,532.0) rotate(65)" font-size="9" font-family="Arial">C[T&gt;C]A</text>
+<rect x="1112.81" y="513.58" width="13.90" height="6.42" fill="#59A14F"/>
+<text transform="translate(1114.8,532.0) rotate(65)" font-size="9" font-family="Arial">C[T&gt;C]C</text>
+<rect x="1127.71" y="505.02" width="13.90" height="14.98" fill="#59A14F"/>
+<text transform="translate(1129.7,532.0) rotate(65)" font-size="9" font-family="Arial">C[T&gt;C]G</text>
+<rect x="1142.60" y="509.30" width="13.90" height="10.70" fill="#59A14F"/>
+<text transform="translate(1144.6,532.0) rotate(65)" font-size="9" font-family="Arial">C[T&gt;C]T</text>
+<rect x="1157.50" y="509.30" width="13.90" height="10.70" fill="#59A14F"/>
+<text transform="translate(1159.5,532.0) rotate(65)" font-size="9" font-family="Arial">G[T&gt;C]A</text>
+<rect x="1172.40" y="507.16" width="13.90" height="12.84" fill="#59A14F"/>
+<text transform="translate(1174.4,532.0) rotate(65)" font-size="9" font-family="Arial">G[T&gt;C]C</text>
+<rect x="1187.29" y="513.58" width="13.90" height="6.42" fill="#59A14F"/>
+<text transform="translate(1189.3,532.0) rotate(65)" font-size="9" font-family="Arial">G[T&gt;C]G</text>
+<rect x="1202.19" y="496.47" width="13.90" height="23.53" fill="#59A14F"/>
+<text transform="translate(1204.2,532.0) rotate(65)" font-size="9" font-family="Arial">G[T&gt;C]T</text>
+<rect x="1217.08" y="507.16" width="13.90" height="12.84" fill="#59A14F"/>
+<text transform="translate(1219.1,532.0) rotate(65)" font-size="9" font-family="Arial">T[T&gt;C]A</text>
+<rect x="1231.98" y="505.02" width="13.90" height="14.98" fill="#59A14F"/>
+<text transform="translate(1234.0,532.0) rotate(65)" font-size="9" font-family="Arial">T[T&gt;C]C</text>
+<rect x="1246.88" y="502.89" width="13.90" height="17.11" fill="#59A14F"/>
+<text transform="translate(1248.9,532.0) rotate(65)" font-size="9" font-family="Arial">T[T&gt;C]G</text>
+<rect x="1261.77" y="507.16" width="13.90" height="12.84" fill="#59A14F"/>
+<text transform="translate(1263.8,532.0) rotate(65)" font-size="9" font-family="Arial">T[T&gt;C]T</text>
+<rect x="1276.67" y="515.72" width="13.90" height="4.28" fill="#EDC948"/>
+<text transform="translate(1278.7,532.0) rotate(65)" font-size="9" font-family="Arial">A[T&gt;G]A</text>
+<rect x="1291.56" y="520.00" width="13.90" height="0.00" fill="#EDC948"/>
+<text transform="translate(1293.6,532.0) rotate(65)" font-size="9" font-family="Arial">A[T&gt;G]C</text>
+<rect x="1306.46" y="513.58" width="13.90" height="6.42" fill="#EDC948"/>
+<text transform="translate(1308.5,532.0) rotate(65)" font-size="9" font-family="Arial">A[T&gt;G]G</text>
+<rect x="1321.35" y="517.86" width="13.90" height="2.14" fill="#EDC948"/>
+<text transform="translate(1323.4,532.0) rotate(65)" font-size="9" font-family="Arial">A[T&gt;G]T</text>
+<rect x="1336.25" y="520.00" width="13.90" height="0.00" fill="#EDC948"/>
+<text transform="translate(1338.2,532.0) rotate(65)" font-size="9" font-family="Arial">C[T&gt;G]A</text>
+<rect x="1351.15" y="517.86" width="13.90" height="2.14" fill="#EDC948"/>
+<text transform="translate(1353.1,532.0) rotate(65)" font-size="9" font-family="Arial">C[T&gt;G]C</text>
+<rect x="1366.04" y="507.16" width="13.90" height="12.84" fill="#EDC948"/>
+<text transform="translate(1368.0,532.0) rotate(65)" font-size="9" font-family="Arial">C[T&gt;G]G</text>
+<rect x="1380.94" y="509.30" width="13.90" height="10.70" fill="#EDC948"/>
+<text transform="translate(1382.9,532.0) rotate(65)" font-size="9" font-family="Arial">C[T&gt;G]T</text>
+<rect x="1395.83" y="517.86" width="13.90" height="2.14" fill="#EDC948"/>
+<text transform="translate(1397.8,532.0) rotate(65)" font-size="9" font-family="Arial">G[T&gt;G]A</text>
+<rect x="1410.73" y="520.00" width="13.90" height="0.00" fill="#EDC948"/>
+<text transform="translate(1412.7,532.0) rotate(65)" font-size="9" font-family="Arial">G[T&gt;G]C</text>
+<rect x="1425.62" y="509.30" width="13.90" height="10.70" fill="#EDC948"/>
+<text transform="translate(1427.6,532.0) rotate(65)" font-size="9" font-family="Arial">G[T&gt;G]G</text>
+<rect x="1440.52" y="513.58" width="13.90" height="6.42" fill="#EDC948"/>
+<text transform="translate(1442.5,532.0) rotate(65)" font-size="9" font-family="Arial">G[T&gt;G]T</text>
+<rect x="1455.42" y="513.58" width="13.90" height="6.42" fill="#EDC948"/>
+<text transform="translate(1457.4,532.0) rotate(65)" font-size="9" font-family="Arial">T[T&gt;G]A</text>
+<rect x="1470.31" y="515.72" width="13.90" height="4.28" fill="#EDC948"/>
+<text transform="translate(1472.3,532.0) rotate(65)" font-size="9" font-family="Arial">T[T&gt;G]C</text>
+<rect x="1485.21" y="517.86" width="13.90" height="2.14" fill="#EDC948"/>
+<text transform="translate(1487.2,532.0) rotate(65)" font-size="9" font-family="Arial">T[T&gt;G]G</text>
+<rect x="1500.10" y="502.89" width="13.90" height="17.11" fill="#EDC948"/>
+<text transform="translate(1502.1,532.0) rotate(65)" font-size="9" font-family="Arial">T[T&gt;G]T</text>
+<text x="25" y="325" transform="rotate(-90 25 325)" font-size="17" font-family="Arial">Mutation count</text>
+<rect x="250" y="605" width="18" height="18" fill="#4E79A7"/>
+<text x="275" y="619" font-size="16" font-family="Arial">C&gt;A</text>
+<rect x="425" y="605" width="18" height="18" fill="#222222"/>
+<text x="450" y="619" font-size="16" font-family="Arial">C&gt;G</text>
+<rect x="600" y="605" width="18" height="18" fill="#E15759"/>
+<text x="625" y="619" font-size="16" font-family="Arial">C&gt;T</text>
+<rect x="775" y="605" width="18" height="18" fill="#76B7B2"/>
+<text x="800" y="619" font-size="16" font-family="Arial">T&gt;A</text>
+<rect x="950" y="605" width="18" height="18" fill="#59A14F"/>
+<text x="975" y="619" font-size="16" font-family="Arial">T&gt;C</text>
+<rect x="1125" y="605" width="18" height="18" fill="#EDC948"/>
+<text x="1150" y="619" font-size="16" font-family="Arial">T&gt;G</text>
+</svg>
