@@ -53,8 +53,3 @@ sbatch --dependency=afterok:$p:$f scripts/10_figures.sh
 ```
 
 Edit `scripts/config.sh` if the data or the repository are elsewhere.
-
-The code is adapted from the group practical repository
-([glcerc/CancerGenomics_Practicals](https://github.com/glcerc/CancerGenomics_Practicals)):
-same analysis logic, with paths moved to `config.sh`, VEP run offline with the course container,
-and the scripts renumbered in run order.
