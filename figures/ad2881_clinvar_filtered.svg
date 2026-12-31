@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="306" viewBox="0 0 920 306">
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="45" font-size="22" font-weight="bold" font-family="Arial" fill="#172b4d">AD2881 - ClinVar (filtered)</text>
+<text x="318" y="107" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">not in ClinVar</text>
+<rect x="330" y="90" width="400.0" height="22" rx="4" fill="#2563eb"/>
+<text x="738.0" y="106" font-size="14" font-family="Arial" fill="#172b4d">18</text>
+<text x="318" y="141" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">Likely_pathogenic</text>
+<rect x="330" y="124" width="22.2" height="22" rx="4" fill="#2563eb"/>
+<text x="360.2" y="140" font-size="14" font-family="Arial" fill="#172b4d">1</text>
+<text x="318" y="175" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">Uncertain_significance</text>
+<rect x="330" y="158" width="22.2" height="22" rx="4" fill="#2563eb"/>
+<text x="360.2" y="174" font-size="14" font-family="Arial" fill="#172b4d">1</text>
+<text x="318" y="209" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">Pathogenic</text>
+<rect x="330" y="192" width="22.2" height="22" rx="4" fill="#2563eb"/>
+<text x="360.2" y="208" font-size="14" font-family="Arial" fill="#172b4d">1</text>
+<text x="35" y="281" font-size="13" font-family="Arial" fill="#64748b">21 filtered of 4737 PASS variants</text>
+</svg>

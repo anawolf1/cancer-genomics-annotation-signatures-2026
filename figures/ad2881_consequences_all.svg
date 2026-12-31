@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="578" viewBox="0 0 920 578">
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="45" font-size="22" font-weight="bold" font-family="Arial" fill="#172b4d">AD2881 - consequences (all PASS, top 12)</text>
+<text x="318" y="107" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">intron_variant</text>
+<rect x="330" y="90" width="400.0" height="22" rx="4" fill="#2563eb"/>
+<text x="738.0" y="106" font-size="14" font-family="Arial" fill="#172b4d">2339</text>
+<text x="318" y="141" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">intergenic_variant</text>
+<rect x="330" y="124" width="285.9" height="22" rx="4" fill="#2563eb"/>
+<text x="623.9" y="140" font-size="14" font-family="Arial" fill="#172b4d">1672</text>
+<text x="318" y="175" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">non_coding_transcript_variant</text>
+<rect x="330" y="158" width="178.2" height="22" rx="4" fill="#2563eb"/>
+<text x="516.2" y="174" font-size="14" font-family="Arial" fill="#172b4d">1042</text>
+<text x="318" y="209" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">downstream_gene_variant</text>
+<rect x="330" y="192" width="54.9" height="22" rx="4" fill="#2563eb"/>
+<text x="392.9" y="208" font-size="14" font-family="Arial" fill="#172b4d">321</text>
+<text x="318" y="243" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">upstream_gene_variant</text>
+<rect x="330" y="226" width="49.9" height="22" rx="4" fill="#2563eb"/>
+<text x="387.9" y="242" font-size="14" font-family="Arial" fill="#172b4d">292</text>
+<text x="318" y="277" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">non_coding_transcript_exon_variant</text>
+<rect x="330" y="260" width="6.2" height="22" rx="4" fill="#2563eb"/>
+<text x="344.2" y="276" font-size="14" font-family="Arial" fill="#172b4d">36</text>
+<text x="318" y="311" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">3_prime_UTR_variant</text>
+<rect x="330" y="294" width="4.1" height="22" rx="4" fill="#2563eb"/>
+<text x="342.1" y="310" font-size="14" font-family="Arial" fill="#172b4d">24</text>
+<text x="318" y="345" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">regulatory_region_variant</text>
+<rect x="330" y="328" width="3.1" height="22" rx="4" fill="#2563eb"/>
+<text x="341.1" y="344" font-size="14" font-family="Arial" fill="#172b4d">18</text>
+<text x="318" y="379" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">5_prime_UTR_variant</text>
+<rect x="330" y="362" width="1.7" height="22" rx="4" fill="#2563eb"/>
+<text x="339.7" y="378" font-size="14" font-family="Arial" fill="#172b4d">10</text>
+<text x="318" y="413" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">missense_variant</text>
+<rect x="330" y="396" width="1.7" height="22" rx="4" fill="#2563eb"/>
+<text x="339.7" y="412" font-size="14" font-family="Arial" fill="#172b4d">10</text>
+<text x="318" y="447" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">NMD_transcript_variant</text>
+<rect x="330" y="430" width="1.2" height="22" rx="4" fill="#2563eb"/>
+<text x="339.2" y="446" font-size="14" font-family="Arial" fill="#172b4d">7</text>
+<text x="318" y="481" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">synonymous_variant</text>
+<rect x="330" y="464" width="0.7" height="22" rx="4" fill="#2563eb"/>
+<text x="338.7" y="480" font-size="14" font-family="Arial" fill="#172b4d">4</text>
+<text x="35" y="553" font-size="13" font-family="Arial" fill="#64748b">Most severe consequence per variant (--pick)</text>
+</svg>

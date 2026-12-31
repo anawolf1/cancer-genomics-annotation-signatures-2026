@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="442" viewBox="0 0 920 442">
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="45" font-size="22" font-weight="bold" font-family="Arial" fill="#172b4d">AD2881 - SIFT and PolyPhen (filtered)</text>
+<text x="318" y="107" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">SIFT none</text>
+<rect x="330" y="90" width="400.0" height="22" rx="4" fill="#2563eb"/>
+<text x="738.0" y="106" font-size="14" font-family="Arial" fill="#172b4d">11</text>
+<text x="318" y="141" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">SIFT tolerated</text>
+<rect x="330" y="124" width="145.5" height="22" rx="4" fill="#2563eb"/>
+<text x="483.5" y="140" font-size="14" font-family="Arial" fill="#172b4d">4</text>
+<text x="318" y="175" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">SIFT deleterious</text>
+<rect x="330" y="158" width="109.1" height="22" rx="4" fill="#2563eb"/>
+<text x="447.1" y="174" font-size="14" font-family="Arial" fill="#172b4d">3</text>
+<text x="318" y="209" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">SIFT deleterious_low_confidence</text>
+<rect x="330" y="192" width="109.1" height="22" rx="4" fill="#2563eb"/>
+<text x="447.1" y="208" font-size="14" font-family="Arial" fill="#172b4d">3</text>
+<text x="318" y="243" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">PolyPhen none</text>
+<rect x="330" y="226" width="400.0" height="22" rx="4" fill="#2563eb"/>
+<text x="738.0" y="242" font-size="14" font-family="Arial" fill="#172b4d">11</text>
+<text x="318" y="277" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">PolyPhen benign</text>
+<rect x="330" y="260" width="218.2" height="22" rx="4" fill="#2563eb"/>
+<text x="556.2" y="276" font-size="14" font-family="Arial" fill="#172b4d">6</text>
+<text x="318" y="311" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">PolyPhen probably_damaging</text>
+<rect x="330" y="294" width="109.1" height="22" rx="4" fill="#2563eb"/>
+<text x="447.1" y="310" font-size="14" font-family="Arial" fill="#172b4d">3</text>
+<text x="318" y="345" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">PolyPhen unknown</text>
+<rect x="330" y="328" width="36.4" height="22" rx="4" fill="#2563eb"/>
+<text x="374.4" y="344" font-size="14" font-family="Arial" fill="#172b4d">1</text>
+<text x="35" y="417" font-size="13" font-family="Arial" fill="#64748b">21 filtered of 4737 PASS variants</text>
+</svg>

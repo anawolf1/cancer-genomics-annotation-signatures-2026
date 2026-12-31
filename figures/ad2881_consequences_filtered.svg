@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="374" viewBox="0 0 920 374">
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="45" font-size="22" font-weight="bold" font-family="Arial" fill="#172b4d">AD2881 - consequences (filtered)</text>
+<text x="318" y="107" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">missense_variant</text>
+<rect x="330" y="90" width="400.0" height="22" rx="4" fill="#2563eb"/>
+<text x="738.0" y="106" font-size="14" font-family="Arial" fill="#172b4d">10</text>
+<text x="318" y="141" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">frameshift_variant</text>
+<rect x="330" y="124" width="160.0" height="22" rx="4" fill="#2563eb"/>
+<text x="498.0" y="140" font-size="14" font-family="Arial" fill="#172b4d">4</text>
+<text x="318" y="175" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">stop_gained</text>
+<rect x="330" y="158" width="120.0" height="22" rx="4" fill="#2563eb"/>
+<text x="458.0" y="174" font-size="14" font-family="Arial" fill="#172b4d">3</text>
+<text x="318" y="209" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">inframe_deletion</text>
+<rect x="330" y="192" width="80.0" height="22" rx="4" fill="#2563eb"/>
+<text x="418.0" y="208" font-size="14" font-family="Arial" fill="#172b4d">2</text>
+<text x="318" y="243" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">splice_acceptor_variant</text>
+<rect x="330" y="226" width="40.0" height="22" rx="4" fill="#2563eb"/>
+<text x="378.0" y="242" font-size="14" font-family="Arial" fill="#172b4d">1</text>
+<text x="318" y="277" text-anchor="end" font-size="14" font-family="Arial" fill="#334155">upstream_gene_variant</text>
+<rect x="330" y="260" width="40.0" height="22" rx="4" fill="#2563eb"/>
+<text x="378.0" y="276" font-size="14" font-family="Arial" fill="#172b4d">1</text>
+<text x="35" y="349" font-size="13" font-family="Arial" fill="#64748b">21 filtered of 4737 PASS variants</text>
+</svg>
