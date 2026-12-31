@@ -22,7 +22,7 @@ SIG_VCF_DIR="$COURSE/2026/mutational_signatures/input"
 GENCODE_CHR12="$COURSE/check_and_delete/Transcriptomics/Data/GENCODE/GENCODE_hg19_chr12.gtf"
 
 # Project folder (this repository) and outputs
-PROJECT="${PROJECT:-/data/users/$USER/cancer-genomics-annotation-signatures}"
+PROJECT="${PROJECT:-/data/users/$USER/cancer-genomics-annotation-signatures-2026}"
 RESULTS="$PROJECT/results"
 HG19="$PROJECT/references/hg19.fa"   # downloaded by 02_prepare_hg19.sh (not in git)
 
